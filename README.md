@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Failure is nature's plan to prepare you for great responsibilities." — **Napolean Hill**
+> "Once you come up with a premise, you have to work out how it all happened. It's a bit like coming up with a spectacular roof design first. Before you can get it up there, you need to build a solid foundation and supporting structure." — **Linwood Barclay**
 
 ---
 <p align="center">
