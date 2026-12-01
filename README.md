@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "My mother was a single mom, and most of the women I know are strong." — **Regina King**
+> "There are five things which no one is able to accomplish in this world:  first, to cease growing old when he is growing old;  second, to cease being sick;  third, to cease dying;  fourth, to deny dissolution when there is dissolution;  fifth, to deny non-being." — **Buddha**
 
 ---
 <p align="center">
