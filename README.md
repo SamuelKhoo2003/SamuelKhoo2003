@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "There are five things which no one is able to accomplish in this world:  first, to cease growing old when he is growing old;  second, to cease being sick;  third, to cease dying;  fourth, to deny dissolution when there is dissolution;  fifth, to deny non-being." — **Buddha**
+> "The doctrine that the earth is neither the center of the universe nor immovable, but moves even with a daily rotation, is absurd, and both philosophically and theologically false, and at the least an error of faith. (Decision against Galileo)" — **Roman Congregation**
 
 ---
 <p align="center">
