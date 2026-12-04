@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "The doctrine that the earth is neither the center of the universe nor immovable, but moves even with a daily rotation, is absurd, and both philosophically and theologically false, and at the least an error of faith. (Decision against Galileo)" — **Roman Congregation**
+> "Film is a very young art that is still evolving. Soon, we shall reach a balance between content and technology." — **Catherine Deneuve**
 
 ---
 <p align="center">
