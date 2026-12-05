@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Film is a very young art that is still evolving. Soon, we shall reach a balance between content and technology." — **Catherine Deneuve**
+> "Although my family - parents and sister - all work in the personnel management business, their real passion is performing, amateur operatic societies and so on." — **Michael Sheen**
 
 ---
 <p align="center">
