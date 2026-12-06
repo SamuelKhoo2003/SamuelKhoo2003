@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Although my family - parents and sister - all work in the personnel management business, their real passion is performing, amateur operatic societies and so on." — **Michael Sheen**
+> "Ignorance and a narrow education lay the foundation of vice, and imitation and custom rear it up." — **Mary Astell**
 
 ---
 <p align="center">
