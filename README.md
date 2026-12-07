@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Ignorance and a narrow education lay the foundation of vice, and imitation and custom rear it up." — **Mary Astell**
+> "And I keep saying, whether you like the president or not, everybody has to pull together and help the president because, as the president goes, so goes the country, as the country goes, so goes your job, your ability to feed your family, your government." — **Michael Bloomberg**
 
 ---
 <p align="center">
