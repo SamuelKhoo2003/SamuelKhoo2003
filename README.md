@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "And I keep saying, whether you like the president or not, everybody has to pull together and help the president because, as the president goes, so goes the country, as the country goes, so goes your job, your ability to feed your family, your government." — **Michael Bloomberg**
+> "I can't change overnight into a serious literary author. You can't compare apples to oranges. William Faulkner was a great literary genius. I am not." — **John Grisham**
 
 ---
 <p align="center">
