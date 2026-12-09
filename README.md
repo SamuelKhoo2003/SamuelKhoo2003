@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "I can't change overnight into a serious literary author. You can't compare apples to oranges. William Faulkner was a great literary genius. I am not." — **John Grisham**
+> "So, after awhile, you can only get so much happiness from a guy who's drunk come up and tell you you're great." — **Rick Derringer**
 
 ---
 <p align="center">
