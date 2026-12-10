@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "So, after awhile, you can only get so much happiness from a guy who's drunk come up and tell you you're great." — **Rick Derringer**
+> "To so enter into it in nature and art that the enjoyed meanings of life may become a part of living is the attitude of aesthetic appreciation." — **George H. Mead**
 
 ---
 <p align="center">
