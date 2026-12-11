@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "To so enter into it in nature and art that the enjoyed meanings of life may become a part of living is the attitude of aesthetic appreciation." — **George H. Mead**
+> "As our country increasingly relies on electronic information storage and communication, it is imperative that our Government amend our information security laws accordingly." — **Jo Ann Davis**
 
 ---
 <p align="center">
