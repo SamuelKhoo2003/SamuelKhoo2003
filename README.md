@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "As our country increasingly relies on electronic information storage and communication, it is imperative that our Government amend our information security laws accordingly." — **Jo Ann Davis**
+> "After 'Skins' I became mildly famous, which was a bit of a disaster." — **Nicholas Hoult**
 
 ---
 <p align="center">
