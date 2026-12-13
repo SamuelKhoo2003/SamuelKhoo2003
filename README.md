@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "After 'Skins' I became mildly famous, which was a bit of a disaster." — **Nicholas Hoult**
+> "It's not cool to be an alcoholic." — **Chester Bennington**
 
 ---
 <p align="center">
