@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Our nation was created in ways that allow human potential to prosper, and it created the greatest nation for people in the history of humanity. Now Obama is dismantling it, because he has no appreciation for our greatness. In fact, he resents it. He blames this country for whatever evils he sees around the world." — **Rush Limbaugh**
+> "My wife is the boss at home, and my daughters are the bosses. I am just the worker. We are a very warm family and very happy." — **Jet Li**
 
 ---
 <p align="center">
