@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "My wife is the boss at home, and my daughters are the bosses. I am just the worker. We are a very warm family and very happy." — **Jet Li**
+> "The fact is that a car used by Gerry Adams and myself during the course of the Mitchell review was bugged by elements within British military intelligence." — **Martin McGuinness**
 
 ---
 <p align="center">
