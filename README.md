@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "The fact is that a car used by Gerry Adams and myself during the course of the Mitchell review was bugged by elements within British military intelligence." — **Martin McGuinness**
+> "De Niro was a hero of mine. And Sean Penn. But I've realized I can't operate at that level of intensity. That's okay for movies. On TV, when you live with horror day in and day out, you have to protect yourself." — **Christopher Meloni**
 
 ---
 <p align="center">
