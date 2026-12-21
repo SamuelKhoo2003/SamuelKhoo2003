@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "... business training in early life should not be regarded solely as insurance against destitution in the case of an emergency. For from business experience women can gain, too, knowledge of the world and of human beings, which should be of immeasurable value to their marriage careers. Self-discipline, co-operation, adaptability, efficiency, economic management,?if she learns these in her business life she is liable for many less heartbreaks and disappointments in her married life." — **Odlum, Hortense**
+> "An organization's intelligence is distributed to the point of being ubiquitous." — **Kevin Kelly**
 
 ---
 <p align="center">
