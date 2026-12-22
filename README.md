@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "An organization's intelligence is distributed to the point of being ubiquitous." — **Kevin Kelly**
+> "If you're out there stressing on your pro day, then you're not going to perform well, so I plan on having a little fun. Play a little music while we're out there throwing the football, have everybody tapping their toes and bobbing their head and just go out there and make the most of the experience." — **Robert Griffin III**
 
 ---
 <p align="center">
