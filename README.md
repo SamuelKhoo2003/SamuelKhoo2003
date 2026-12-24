@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Happiness is a butterfly, which when pursued, is always just beyond your grasp, but which, if you will sit down quietly, may alight upon you." — **Nathaniel Hawthorne**
+> "First, I prepare. Then I have faith." — **Joe Namath**
 
 ---
 <p align="center">
