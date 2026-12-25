@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "First, I prepare. Then I have faith." — **Joe Namath**
+> "After a fellow gets famous it doesn't take long for someone to bob up that used to sit by him in school." — **Kin Hubbard**
 
 ---
 <p align="center">
