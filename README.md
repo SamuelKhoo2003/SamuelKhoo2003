@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "After a fellow gets famous it doesn't take long for someone to bob up that used to sit by him in school." — **Kin Hubbard**
+> "The person you consider ignorant and insignificant is the one who came from God, that he might learn bliss from grief and knowledge from gloom." — **Khalil Gibran**
 
 ---
 <p align="center">
