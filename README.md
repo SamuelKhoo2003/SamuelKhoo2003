@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "The person you consider ignorant and insignificant is the one who came from God, that he might learn bliss from grief and knowledge from gloom." — **Khalil Gibran**
+> "To know even one life has breathed easier because you have lived. This is to have succeeded." — **Ralph Waldo Emerson**
 
 ---
 <p align="center">
