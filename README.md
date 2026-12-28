@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "To know even one life has breathed easier because you have lived. This is to have succeeded." — **Ralph Waldo Emerson**
+> "To all the positions, I just bring the determination to win. Me being an unselfish player, I think that can carry on to my teammates. When you have one of the best players on the court being unselfish, I think that transfers to the other players." — **LeBron James**
 
 ---
 <p align="center">
