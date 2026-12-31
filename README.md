@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "Let me be the first to tell you, drinking alcohol is the worst thing to do in cold weather. Hot soup is the best because the process of digesting food helps to warm you up." — **Morgan Freeman**
+> "To be happy, we must be true to nature and carry our age along with us. " — **Hazlitt, William**
 
 ---
 <p align="center">
