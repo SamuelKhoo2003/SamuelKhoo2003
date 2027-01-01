@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "To be happy, we must be true to nature and carry our age along with us. " — **Hazlitt, William**
+> "I see the whole concept of Generation X implies that everyone has lost hope." — **Alanis Morissette**
 
 ---
 <p align="center">
