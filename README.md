@@ -25,7 +25,7 @@ Welcome to my GitHub profile! I'm passionate about coding, learning new technolo
 
 ## ✨ Quote of the Day ✨
 
-> "I see the whole concept of Generation X implies that everyone has lost hope." — **Alanis Morissette**
+> "Love and dignity cannot share the same abode. " — **Ovid**
 
 ---
 <p align="center">
